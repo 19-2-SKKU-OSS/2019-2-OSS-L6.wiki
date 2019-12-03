@@ -1,16 +1,16 @@
 2019-2-OSS-L6 wiki
 ===================
 # 팀장
-  * 표세승 2016****** name/email@gmail.com
+  * 표세승 2016314794 name/email@gmail.com
   > 담당 : 정적 페이지 제작
 # 팀원
-  * 유재민 2018****** name/email@gmail.com
+  * 유재민 2018312113 name/email@gmail.com
   > 담당 : 주석 번역,
-  * 김도현 2019310634 bidulki/email@gmail.com
+  * 김도현 2019310634 bidulki/roseehgus@gmail.com
   > 담당 : 위키 제작,
   * 이대희 2019312978 L2dulgi/2000daehee@gmail.com
   > 담당 : 위키 제작,
-  * 유재민 2019313392 name/email@gmal.com
+  * 박지훈 2019313392 name/email@gmal.com
   > 담당 : 주석 번역,
 
 # 진행 프로젝트
