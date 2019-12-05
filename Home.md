@@ -2,7 +2,7 @@
 ===================
 # 팀장
   * 표세승 2016314794 [PYO-SE-SEUNG](https://github.com/PYO-SE-SEUNG)/email@gmail.com
-  > 담당 : 정적 페이지 제작
+  > 담당 : 정적 페이지 제작, Conversion & Cipher 파트 번역 및 추가
 # 팀원
   * 유재민 2018312113 [yjm7455](https://github.com/yjm7455)/email@gmail.com
   > 담당 : 주석 번역,
