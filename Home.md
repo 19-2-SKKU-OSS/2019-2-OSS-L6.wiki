@@ -10,7 +10,7 @@
   > 담당 : 위키 제작,
   * 이대희/ 2019312978/ [L2dulgi](https://github.com/L2dulgi)/ 2000daehee@gmail.com
   > 담당 : 위키 제작,
-  * 박지훈/ 2019313392/ [qkrwlgns0605](https://github.com/qkrwlgns0605)/ email@gmal.com
+  * 박지훈/ 2019313392/ [qkrwlgns0605](https://github.com/qkrwlgns0605)/ qkrwlgns0605@gmal.com
   > 담당 : 주석 번역,
 
 # 진행 프로젝트
