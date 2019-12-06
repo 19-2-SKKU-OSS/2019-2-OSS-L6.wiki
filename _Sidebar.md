@@ -3,4 +3,4 @@
 * [Home](https://github.com/19-2-SKKU-OSS/2019-2-OSS-L6/wiki)
 * 프로젝트 활동 내용
    * [팀 활동 내용]
-   * [개인 활동 내용]
+   * [개인 활동 내용](https://github.com/19-2-SKKU-OSS/2019-2-OSS-L6/wiki/%EA%B0%9C%EC%9D%B8-%ED%99%9C%EB%8F%99-%EB%82%B4%EC%9A%A9)
