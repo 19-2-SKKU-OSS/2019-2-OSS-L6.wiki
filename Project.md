@@ -1,6 +1,8 @@
 # 선정 프로젝트 소개 
+![TheAlgorithms](https://avatars2.githubusercontent.com/u/20487725?s=200&v=4)
 * 프로젝트명
    * TheAlgorithms / JAVA
+
 * 프로젝트 Github
    * [github.com/TheAlgorithms/Java](github.com/TheAlgorithms/Java) 
 * 프로젝트 목적
