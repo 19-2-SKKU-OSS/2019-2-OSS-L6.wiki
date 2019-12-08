@@ -11,7 +11,7 @@
   * 이대희/ 2019312978/ [L2dulgi](https://github.com/L2dulgi)/ 2000daehee@gmail.com
   > 담당 : 위키 제작,
   * 박지훈/ 2019313392/ [qkrwlgns0605](https://github.com/qkrwlgns0605)/ qkrwlgns0605@gmail.com
-  > 담당 : Sorts & Others 파트 알고리즘 설명 및 주석 추가
+  > 담당 : Sorts & Others 파트 알고리즘 설명 및 주석, 새로운 알고리즘 추가
 
 # 진행 프로젝트
 The algorithms
