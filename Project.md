@@ -1,1 +1,1 @@
-# copy the algorithms
+# 프로젝트 선정 이유 및 목적.
