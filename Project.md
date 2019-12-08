@@ -1,6 +1,6 @@
 # 선정 프로젝트 소개 
 * 프로젝트명
-   * TheAlgorithms
+   * TheAlgorithms / JAVA
 * 프로젝트 Github
    * [github.com/TheAlgorithms/Java](github.com/TheAlgorithms/Java) 
 * 프로젝트 목적
