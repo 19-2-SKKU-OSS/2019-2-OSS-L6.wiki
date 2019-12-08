@@ -3,6 +3,7 @@
 # 팀장
   * 표세승/ 2016314794/ [PYO-SE-SEUNG](https://github.com/PYO-SE-SEUNG)/ 97ss93sh@gmail.com
   > 담당 : 정적 페이지 제작, Conversion & Cipher 파트
+# 팀원
   * 유재민/ 2018312113/ [yjm7455](https://github.com/yjm7455)/ email@gmail.com
   > 담당 : 주석 번역,
   * 김도현/ 2019310634/ [bidulki](https://github.com/bidulki)/ roseehgus@gmail.com
@@ -12,5 +13,4 @@
   * 박지훈/ 2019313392/ [qkrwlgns0605](https://github.com/qkrwlgns0605)/ qkrwlgns0605@gmail.com
   > 담당 : Sorts & Others 파트 
 
-# 진행 프로젝트
-The algorithms
+
